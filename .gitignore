@@ -1,0 +1,16 @@
+# OS / editor noise
+.DS_Store
+*.swp
+*.swo
+
+# Nix / direnv
+.direnv/
+result
+
+# Solidity / Foundry outputs
+cache/
+out/
+broadcast/
+
+# Logs
+*.log
