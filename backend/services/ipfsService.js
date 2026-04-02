@@ -5,6 +5,7 @@ import { baseURL, jwt } from "../config/pinata.js";
 
 export const uploadToIPFS = async (filePath, fileName) => {
   const formData = new FormData();
+  formData.append("network", "public");
   formData.append("file", createReadStream(filePath), fileName);
 
   const response = await axios.post(
